@@ -35,7 +35,7 @@ Automatic merge is performed by external programs called 'merge drivers'.
 
 Built-in drivers
 - text
--- show ancestor version : config variable merge.conflictstyle=diff3
+-- show ancestor version : config variable `merge.conflictstyle=diff3`
 - binary - keep the version on the current branch in worktree, but leave path in conflict (for manual merge)
 - union
 
