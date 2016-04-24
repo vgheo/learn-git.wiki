@@ -1,3 +1,6 @@
+
+
+
 # Git detached work tree
 ```
 $ GIT_WORK_TREE=/var/www/www.example.org git checkout -f
@@ -19,3 +22,5 @@ git clone  --single-branch
 git remote set-url --push
 ```
 * https://technosorcery.net/blog/2011/12/26/how-i-use-different-fetch-and-push-urls-in-git/
+
+***
