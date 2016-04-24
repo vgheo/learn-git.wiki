@@ -1,3 +1,7 @@
+# External links
+
+* [How to make Git preserve specific files while merging](https://medium.com/@porteneuve/how-to-make-git-preserve-specific-files-while-merging-18c92343826b#.wsdvluk8c)
+
 
 # Git detached work tree
 ```
@@ -21,9 +25,23 @@ git remote set-url --push
 ```
 * https://technosorcery.net/blog/2011/12/26/how-i-use-different-fetch-and-push-urls-in-git/
 
+# Merge customization
 
-# Merge drivers
-Automatic merge is performed by external programs called 'merge drivers'
+Merge is controlled by
+- strategy
+- drivers
 
-ref:
-- 
+Automatic merge is performed by external programs called 'merge drivers'.
+* On PATH: `git-merge-mydriver`
+*  .git/config:
+```
+merge.mydriver.driver=git-merge-mydriver %O %A %B
+```
+* .gitattributes:
+```
+filename merge=mydriver
+```
+
+refs:
+- [post explaining merge drivers/strategy](http://stackoverflow.com/questions/23140240/git-how-do-i-add-a-custom-merge-strategy)
+- [sample: merge driver for PO files](https://gist.github.com/mezis/1605647)
