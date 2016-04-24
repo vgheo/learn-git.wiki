@@ -32,6 +32,14 @@ Merge is controlled by
 - drivers
 
 Automatic merge is performed by external programs called 'merge drivers'.
+
+Built-in drivers
+- text
+-- show ancestor version : config variable merge.conflictstyle=diff3
+- binary - keep the version on the current branch in worktree, but leave path in conflict (for manual merge)
+- union
+
+## Configure a custom merge driver
 * On PATH: `git-merge-mydriver`
 *  .git/config:
 ```
@@ -42,7 +50,7 @@ merge.mydriver.driver=git-merge-mydriver %O %A %B
 filename merge=mydriver
 ```
 
-refs:
+## refs
 - [post explaining merge drivers/strategy](http://stackoverflow.com/questions/23140240/git-how-do-i-add-a-custom-merge-strategy)
 - [sample: merge driver for PO files](https://gist.github.com/mezis/1605647)
 - https://git-scm.com/docs/gitattributes : merge
