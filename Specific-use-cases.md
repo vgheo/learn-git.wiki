@@ -45,3 +45,13 @@ filename merge=mydriver
 refs:
 - [post explaining merge drivers/strategy](http://stackoverflow.com/questions/23140240/git-how-do-i-add-a-custom-merge-strategy)
 - [sample: merge driver for PO files](https://gist.github.com/mezis/1605647)
+- https://git-scm.com/docs/gitattributes : merge
+
+# Diff customization
+
+* diff driver 
+* text diff on binary files (pre-diff filter)
+
+refs:
+- https://git-scm.com/docs/gitattributes : diff
+
